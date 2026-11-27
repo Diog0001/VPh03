@@ -1,0 +1,2 @@
+DATABASE_PATH=data/crm.db
+CRM_API=http://127.0.0.1:8000
